@@ -1,5 +1,4 @@
-# Nullermænd - autoriserede sælgere af reklamepladser (IAB app-ads.txt)
+# Fluffkin / Nullermænd - autoriserede sælgere af reklamepladser (IAB app-ads.txt)
 # Skal ligge i ROD-mappen af det domæne, der står som udviklerens hjemmeside i App Store.
-# Erstat pub-id'et med dit eget fra AdMob (Apps -> Vis alle apps -> app-ads.txt).
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1515154481469600, DIRECT, f08c47fec0942fa0
 # Mediation-partnere tilføjer deres egne linjer her, når de slås til (se docs/REKLAMER.md).
